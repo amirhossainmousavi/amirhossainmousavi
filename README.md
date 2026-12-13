@@ -2,87 +2,81 @@
 
 # Amirhossein Mousavi
 
-### ML Engineer · Reinforcement Learning · Deep Learning
+### AI/ML Engineer · AI Systems · Model Optimization · Edge AI
 
-Building intelligent systems with **Machine Learning, Deep Learning, and Reinforcement Learning**.
+Building toward efficient, reliable AI systems — from model internals and GPU execution to production inference and edge deployment.
 
 [![X](https://img.shields.io/badge/X-@amirshahriar__20-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/amirshahriar_20)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amirhossein%20Mousavi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amirshahriar-mousavi-438728201/)
-[![Telegram](https://img.shields.io/badge/Telegram-@amirhosseinmousavi__23-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/amirhosseinmousavi_23)
+[![Telegram](https://img.shields.io/badge/Telegram-@amirhosseinmousavi__23-26A5E4?style=flat-square&logo=telegram)](https://t.me/amirhosseinmousavi_23)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## About
 
-I'm an **ML Engineer** focused on building and experimenting with intelligent systems, with a particular interest in **Reinforcement Learning**.
+My long-term direction is **AI Systems Engineering**: understanding how models execute on real hardware, identifying compute and memory bottlenecks, optimizing models and runtimes, and deploying dependable inference services across GPU and edge platforms.
 
-My work and learning interests span **machine learning, deep learning, reinforcement learning, optimization, and scalable ML systems**.
+I approach AI from both an engineering and research perspective. I care about measurable performance, reproducible experiments, and understanding the trade-offs behind latency, throughput, memory use, power, and model quality.
 
-```text
-Problem
-   ↓
-Data / Environment
-   ↓
-Learning Algorithm
-   ↓
-Model / Policy
-   ↓
-Training & Evaluation
-   ↓
-Deployment & Iteration
-```
+## Current Technical Focus
 
-## 🤖 Machine Learning Stack
+| Area | Focus |
+|---|---|
+| **AI Infrastructure** | Linux, GPU architecture, CUDA, memory behavior, profiling |
+| **LLM Inference** | Model serving, KV-cache, attention, batching, inference performance |
+| **Model Optimization** | Quantization, compression, PyTorch, compiler-assisted optimization, Triton |
+| **Distributed Systems for ML** | Multi-GPU execution, PyTorch DDP/FSDP, NCCL |
+| **Edge AI** | ONNX Runtime, TensorRT, Jetson-class deployment, performance and power measurement |
+| **Research Direction** | AI acceleration on FPGA, hardware-aware optimization, reproducible benchmarking |
+| **Robotics** | ROS 2, simulation, computer vision, MoveIt 2, robotics + Edge AI |
 
-### Machine Learning & Deep Learning
+*These are my focus and learning directions; project pages and benchmarks are the place to track demonstrated implementation results.*
+
+## Engineering Principles
+
+- **Measure first:** establish a baseline before optimizing.
+- **Understand the bottleneck:** distinguish compute-bound from memory-bound behavior.
+- **Optimize end to end:** model quality, runtime, serving, and hardware all matter.
+- **Make results reproducible:** document configurations, metrics, and experimental constraints.
+- **Prefer depth over tool collecting:** use a focused toolchain and understand it well.
+
+## Selected Areas & Tools
+
+### Languages and Core Engineering
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-### Reinforcement Learning
-![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A7?style=flat-square)
-![Stable Baselines3](https://img.shields.io/badge/Stable--Baselines3-1E88E5?style=flat-square)
-![Ray RLlib](https://img.shields.io/badge/RLlib-028CF0?style=flat-square&logo=ray&logoColor=white)
-
-**Areas of interest:**
-
-- Reinforcement Learning
-- Deep Reinforcement Learning
-- Policy Gradient Methods
-- Value-Based Learning
-- Actor–Critic Methods
-- Reward Design & Optimization
-- Sequential Decision Making
-- Simulation & Environment Design
-- Model Evaluation & Experimentation
-
-### Engineering & Experimentation
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
----
+### ML, Inference, and Systems
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## 🔬 What I'm Exploring
+### Robotics and Hardware-Aware AI
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![FPGA](https://img.shields.io/badge/FPGA-Hardware%20Acceleration-6A5ACD?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-- 🧠 Reinforcement Learning algorithms and agents
-- 🎯 Policy optimization and decision-making
-- 🤖 Deep Learning architectures
-- 🧪 ML experimentation and evaluation
-- 🌍 Simulated environments and agent training
-- ⚡ Efficient training and inference
-- 🔧 Production-oriented ML engineering
+## Research Interests
 
----
+- Efficient LLM inference and memory-aware execution
+- Quantization and hardware-aware model optimization
+- GPU kernels, parallelism, and performance profiling
+- Edge AI: latency, power, thermal behavior, and deployment constraints
+- FPGA-based AI acceleration and GPU/edge/FPGA comparisons
+- Robotics systems integrating perception, inference, and manipulation
 
-## 🌐 Connect
+## What You'll Find Here
 
-If you're interested in **Machine Learning, Reinforcement Learning, Deep Learning, or intelligent systems**, feel free to connect.
+I use GitHub to document experiments and build a portfolio of engineering work: implementations, benchmarks, deployment projects, and research-oriented prototypes. I aim to make performance claims traceable to code, configurations, and measured results.
+
+## Connect
 
 - **X:** [@amirshahriar_20](https://x.com/amirshahriar_20)
 - **LinkedIn:** [Amirhossein Mousavi](https://www.linkedin.com/in/amirshahriar-mousavi-438728201/)
@@ -90,6 +84,6 @@ If you're interested in **Machine Learning, Reinforcement Learning, Deep Learnin
 
 <div align="center">
 
-### Learning, building, and training intelligent systems. 🧠⚡
+**Understand the system. Measure the bottleneck. Optimize the whole path.**
 
 </div>

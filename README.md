@@ -34,14 +34,6 @@ I approach AI from both an engineering and research perspective. I care about me
 
 *These are my focus and learning directions; project pages and benchmarks are the place to track demonstrated implementation results.*
 
-## Engineering Principles
-
-- **Measure first:** establish a baseline before optimizing.
-- **Understand the bottleneck:** distinguish compute-bound from memory-bound behavior.
-- **Optimize end to end:** model quality, runtime, serving, and hardware all matter.
-- **Make results reproducible:** document configurations, metrics, and experimental constraints.
-- **Prefer depth over tool collecting:** use a focused toolchain and understand it well.
-
 ## Selected Areas & Tools
 
 ### Languages and Core Engineering
@@ -71,10 +63,6 @@ I approach AI from both an engineering and research perspective. I care about me
 - Edge AI: latency, power, thermal behavior, and deployment constraints
 - FPGA-based AI acceleration and GPU/edge/FPGA comparisons
 - Robotics systems integrating perception, inference, and manipulation
-
-## What You'll Find Here
-
-I use GitHub to document experiments and build a portfolio of engineering work: implementations, benchmarks, deployment projects, and research-oriented prototypes. I aim to make performance claims traceable to code, configurations, and measured results.
 
 ## Connect
 
